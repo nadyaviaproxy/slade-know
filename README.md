@@ -9,14 +9,33 @@ This project is at the planning/prototype stage. The first product direction is 
 - Home/feed with search, navigation, discipline filters, and post cards.
 - Post detail overlay/panel that opens from the feed.
 
+## Run Locally
+
+Install the project once:
+
+```bash
+npm install
+```
+
+Start the local website:
+
+```bash
+npm run dev
+```
+
+Then open:
+
+```text
+http://localhost:3000
+```
+
 ## Start Here
 
-- [HTML wireframe prototype](index.html)
 - [Project plan](docs/project-plan.md)
 
 ## Prototype Notes
 
-The first prototype is a single HTML file with inline CSS and a small amount of JavaScript for the post detail panel. It can be opened directly in a browser.
+The current prototype is a Next.js app with mock post data and local-only routing. It is intentionally configured for easy local design work first.
 
 ## Recommended First Build
 
